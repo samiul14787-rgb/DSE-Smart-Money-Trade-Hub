@@ -1,13 +1,11 @@
 {
   "source": "StockChartBD public API",
-  "updated_at_utc": "2026-12-28T09:59:20.242509+00:00",
+  "updated_at_utc": "2026-12-28T10:56:42.375560+00:00",
   "universe_count": 413,
-  "batch": 0,
+  "batch": 1,
   "batches": 4,
-  "batch_success_count": 103,
-  "batch_failed_count": 1,
-  "total_rows": 53488,
-  "failed_symbols": [
-    "AMCL(PRAN)"
-  ]
+  "batch_success_count": 104,
+  "batch_failed_count": 0,
+  "total_rows": 110103,
+  "failed_symbols": []
 }
