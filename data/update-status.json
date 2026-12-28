@@ -1,11 +1,11 @@
 {
   "source": "StockChartBD public API",
-  "updated_at_utc": "2026-12-28T10:56:42.375560+00:00",
+  "updated_at_utc": "2026-12-28T11:47:52.844491+00:00",
   "universe_count": 413,
-  "batch": 1,
+  "batch": 2,
   "batches": 4,
   "batch_success_count": 104,
   "batch_failed_count": 0,
-  "total_rows": 110103,
+  "total_rows": 165387,
   "failed_symbols": []
 }
